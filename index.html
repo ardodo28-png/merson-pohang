@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>메르송 MERSON · 포항 바다 앞 숙소</title>
+  <meta name="description" content="포항 바다 곁, 하얗고 조용한 쉼. 메르송에서 파도 소리와 함께 머무세요.">
+  <meta property="og:title" content="메르송 MERSON · 포항 숙소">
+  <meta property="og:description" content="포항 바다 곁, 하얗고 조용한 쉼.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/hero.jpg">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <!-- ===== 상단 메뉴 ===== -->
+  <header class="nav" id="top">
+    <div class="nav__inner">
+      <a class="nav__logo" href="#top" aria-label="메르송 처음으로">
+        <span class="nav__logo-en">MERSON</span>
+        <span class="nav__logo-ko">메르송</span>
+      </a>
+      <button class="nav__toggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span>
+      </button>
+      <nav class="nav__menu" id="nav-menu">
+        <a href="#about">소개</a>
+        <a href="#rooms">객실 안내</a>
+        <a href="#facilities">부대시설</a>
+        <a href="#location">오시는 길</a>
+        <a href="#reserve">예약 문의</a>
+        <a class="btn btn--sm btn--dark" data-booking href="#" target="_blank" rel="noopener">예약하기</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== 메인 소개 ===== -->
+    <section class="hero">
+      <div class="photo hero__photo" data-photo="images/hero.jpg">
+        <span class="photo__label">메인 사진 · images/hero.jpg</span>
+      </div>
+      <div class="hero__content">
+        <p class="eyebrow">POHANG · STAY BY THE SEA</p>
+        <h1 class="hero__title">파도 소리 곁,<br>하얀 쉼</h1>
+        <p class="hero__lead">포항 바다 가까이, 조용히 머무는 숙소 메르송</p>
+        <div class="hero__actions">
+          <a class="btn btn--dark" data-booking href="#" target="_blank" rel="noopener">네이버로 예약하기</a>
+          <a class="btn btn--ghost" href="#rooms">객실 둘러보기</a>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#about" aria-label="아래로">SCROLL</a>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container about__grid">
+        <div class="about__text reveal">
+          <p class="eyebrow">ABOUT</p>
+          <h2 class="section__title">바다를 닮은<br>머무름</h2>
+          <p>
+            메르송(Merson)은 바다를 뜻하는 ‘mer’에서 이름을 가져왔습니다.
+            하얀 공간에 햇살과 바람을 들이고, 머무는 동안은 파도 소리만 남도록
+            꼭 필요한 것만 정갈하게 준비했습니다.
+          </p>
+          <p>
+            포항의 바다와 하늘이 가장 아름다운 시간을, 메르송에서 천천히 보내세요.
+          </p>
+        </div>
+        <div class="about__photos reveal">
+          <div class="photo photo--tall" data-photo="images/about-1.jpg">
+            <span class="photo__label">소개 사진 1 · images/about-1.jpg</span>
+          </div>
+          <div class="photo" data-photo="images/about-2.jpg">
+            <span class="photo__label">소개 사진 2 · images/about-2.jpg</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 객실 안내 ===== -->
+    <!-- 객실 정보는 각 <article class="room"> 안의 글자를 직접 고쳐 주세요. 객실이 더 있으면 article 하나를 통째로 복사하면 됩니다. -->
+    <section class="section section--sand" id="rooms">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">ROOMS</p>
+          <h2 class="section__title">객실 안내</h2>
+          <p class="section__desc">모든 객실은 화이트 톤으로 꾸며져 있으며, 침구와 수건은 매번 새로 준비합니다.</p>
+        </div>
+
+        <div class="rooms">
+          <article class="room reveal">
+            <div class="photo room__photo" data-photo="images/room-1.jpg">
+              <span class="photo__label">객실 1 사진 · images/room-1.jpg</span>
+            </div>
+            <div class="room__body">
+              <p class="room__en">OCEAN</p>
+              <h3 class="room__name">오션 룸</h3>
+              <p class="room__desc">창 너머로 바다가 펼쳐지는 메르송의 대표 객실입니다.</p>
+              <ul class="room__specs">
+                <li><span>인원</span>기준 2명 / 최대 4명</li>
+                <li><span>침대</span>퀸 1</li>
+                <li><span>구조</span>침실 1 · 욕실 1</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="room reveal">
+            <div class="photo room__photo" data-photo="images/room-2.jpg">
+              <span class="photo__label">객실 2 사진 · images/room-2.jpg</span>
+            </div>
+            <div class="room__body">
+              <p class="room__en">BREEZE</p>
+              <h3 class="room__name">브리즈 룸</h3>
+              <p class="room__desc">바람이 잘 드는 아늑한 객실로, 둘이서 조용히 쉬기 좋습니다.</p>
+              <ul class="room__specs">
+                <li><span>인원</span>기준 2명 / 최대 2명</li>
+                <li><span>침대</span>퀸 1</li>
+                <li><span>구조</span>원룸 · 욕실 1</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="room reveal">
+            <div class="photo room__photo" data-photo="images/room-3.jpg">
+              <span class="photo__label">객실 3 사진 · images/room-3.jpg</span>
+            </div>
+            <div class="room__body">
+              <p class="room__en">FAMILY</p>
+              <h3 class="room__name">패밀리 룸</h3>
+              <p class="room__desc">넉넉한 공간에서 가족·친구와 함께 머물기 좋은 객실입니다.</p>
+              <ul class="room__specs">
+                <li><span>인원</span>기준 4명 / 최대 6명</li>
+                <li><span>침대</span>퀸 2</li>
+                <li><span>구조</span>침실 2 · 욕실 2</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <p class="rooms__note reveal">
+          체크인 <strong data-config="checkIn">15:00</strong> · 체크아웃 <strong data-config="checkOut">11:00</strong>
+          &nbsp;|&nbsp; 요금과 예약 가능 날짜는 네이버 예약에서 확인해 주세요.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== 부대시설 ===== -->
+    <!-- 실제 시설에 맞게 항목을 고치거나 지워 주세요. -->
+    <section class="section" id="facilities">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">FACILITIES</p>
+          <h2 class="section__title">부대시설</h2>
+        </div>
+
+        <div class="facilities">
+          <div class="facility reveal">
+            <div class="photo facility__photo" data-photo="images/facility-1.jpg">
+              <span class="photo__label">images/facility-1.jpg</span>
+            </div>
+            <h3>바비큐</h3>
+            <p>바다 바람 맞으며 즐기는 저녁 바비큐 (사전 예약)</p>
+          </div>
+          <div class="facility reveal">
+            <div class="photo facility__photo" data-photo="images/facility-2.jpg">
+              <span class="photo__label">images/facility-2.jpg</span>
+            </div>
+            <h3>테라스</h3>
+            <p>바다와 노을을 바라볼 수 있는 야외 테라스</p>
+          </div>
+          <div class="facility reveal">
+            <div class="photo facility__photo" data-photo="images/facility-3.jpg">
+              <span class="photo__label">images/facility-3.jpg</span>
+            </div>
+            <h3>주방</h3>
+            <p>간단한 조리가 가능한 주방과 기본 식기 구비</p>
+          </div>
+          <div class="facility reveal">
+            <div class="photo facility__photo" data-photo="images/facility-4.jpg">
+              <span class="photo__label">images/facility-4.jpg</span>
+            </div>
+            <h3>주차</h3>
+            <p>숙소 내 무료 주차 공간</p>
+          </div>
+        </div>
+
+        <ul class="amenities reveal" aria-label="객실 비품">
+          <li>무료 Wi-Fi</li>
+          <li>에어컨 · 난방</li>
+          <li>TV</li>
+          <li>냉장고 · 전자레인지</li>
+          <li>헤어드라이어</li>
+          <li>수건 · 기본 세면도구</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 오시는 길 ===== -->
+    <section class="section section--sand" id="location">
+      <div class="container location">
+        <div class="location__info reveal">
+          <p class="eyebrow">LOCATION</p>
+          <h2 class="section__title">오시는 길</h2>
+          <dl class="info-list">
+            <div>
+              <dt>주소</dt>
+              <dd>
+                <span data-config="address">경상북도 포항시</span>
+                <button class="copy-btn" type="button" data-copy="address">주소 복사</button>
+              </dd>
+            </div>
+            <div>
+              <dt>자동차</dt>
+              <dd>내비게이션에 ‘메르송’ 또는 위 주소를 입력해 주세요. 숙소 내 주차 가능합니다.</dd>
+            </div>
+            <div>
+              <dt>대중교통</dt>
+              <dd>KTX 포항역에서 택시로 이동하시는 것을 추천합니다.</dd>
+            </div>
+          </dl>
+          <div class="map-links">
+            <a class="btn btn--line" data-map="naver" href="#" target="_blank" rel="noopener">네이버 지도</a>
+            <a class="btn btn--line" data-map="kakao" href="#" target="_blank" rel="noopener">카카오맵</a>
+          </div>
+        </div>
+        <div class="photo location__map reveal" data-photo="images/map.jpg">
+          <span class="photo__label">지도 또는 외관 사진 · images/map.jpg</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 예약 문의 ===== -->
+    <section class="section reserve" id="reserve">
+      <div class="container reserve__inner reveal">
+        <p class="eyebrow">RESERVATION</p>
+        <h2 class="section__title">예약 문의</h2>
+        <p class="section__desc">예약은 네이버 예약에서 실시간으로 하실 수 있습니다.<br>궁금한 점은 전화나 인스타그램으로 편하게 문의해 주세요.</p>
+
+        <a class="btn btn--dark btn--lg" data-booking href="#" target="_blank" rel="noopener">네이버 예약 바로가기</a>
+
+        <div class="contact-cards">
+          <a class="contact-card" data-tel href="#">
+            <span class="contact-card__label">전화 문의</span>
+            <span class="contact-card__value" data-config="phone">010-0000-0000</span>
+          </a>
+          <a class="contact-card" data-insta href="#" target="_blank" rel="noopener">
+            <span class="contact-card__label">인스타그램</span>
+            <span class="contact-card__value" data-config-insta>@merson_pohang</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <p class="footer__logo">MERSON</p>
+        <p class="footer__text"><span data-config="name">메르송</span> · <span data-config="address">경상북도 포항시</span></p>
+        <p class="footer__text">T. <span data-config="phone">010-0000-0000</span></p>
+      </div>
+      <p class="footer__copy">© <span id="year">2026</span> MERSON. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- 휴대폰 하단 고정 버튼 -->
+  <div class="mobile-cta">
+    <a class="mobile-cta__call" data-tel href="#">전화하기</a>
+    <a class="mobile-cta__book" data-booking href="#" target="_blank" rel="noopener">예약하기</a>
+  </div>
+
+  <script src="assets/config.js"></script>
+  <script src="assets/main.js"></script>
+</body>
+</html>
